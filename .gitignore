@@ -1,0 +1,8 @@
+# Local files
+.DS_Store
+Thumbs.db
+*.swp
+.env
+.env.local
+*.log
+/web/downloads/

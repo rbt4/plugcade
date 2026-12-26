@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ff522e">
+  <meta name="description" content="Put your classic games on a USB drive and play them on any Windows computer from one simple, kid-friendly screen. Free and offline.">
+  <title>Plugcade — One portable home for your old games</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Plugcade — your old games on a USB drive">
+  <meta property="og:description" content="A free, tiny, offline game launcher for Windows.">
+  <link rel="stylesheet" href="styles.css?v=0.6.0">
+  <link rel="stylesheet" href="refine.css?v=0.6.0">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header>
+  <a class="brand" href="#top"><b>P</b><span>PLUGCADE<small>YOUR ARCADE. ANYWHERE.</small></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span aria-hidden="true">☰</span><span>Menu</span></button>
+  <nav id="site-nav" class="site-nav"><a href="#play-live">Try it</a><a href="#what">How it works</a><a href="#formats">Systems</a><a href="#downloads">Download</a><a class="tiny" href="https://ko-fi.com/rbt4dev">KO-FI +</a></nav>
+</header>
+
+<main id="main-content">
+  <span id="top" class="anchor-target" aria-hidden="true"></span>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">FREE GAME LAUNCHER FOR WINDOWS</span>
+      <h1>Your old games. <em>One tiny portable home.</em></h1>
+      <p>Put your classic games on a USB drive and play them from one big, simple screen. Nothing to install, no internet needed, and easy enough for kids.</p>
+      <div class="buttons"><a class="button primary" href="#downloads">↓ DOWNLOAD</a><a class="button secondary" href="#play-live">TRY IT HERE →</a></div>
+      <div class="trust"><span>✓ Under 25 KB</span><span>✓ No installation</span><span>✓ No internet</span></div>
+      <small class="hero-note">You bring your own games and emulators. Plugcade does the organizing and launching.</small>
+    </div>
+    <div class="usb-scene" aria-label="Illustration of a Plugcade USB library connected to an old computer">
+      <div class="monitor"><div class="screen"><i>PORTABLE LIBRARY READY</i><strong>26 SYSTEMS</strong><span>GAMES · EMULATORS · SAVES</span></div><div class="stand"></div></div>
+      <div class="usb"><b>P</b><span>PLUGCADE</span></div>
+    </div>
+  </section>
+
+  <section id="play-live" class="live-arcade">
+    <div class="live-copy">
+      <span class="eyebrow">TRY IT IN YOUR BROWSER</span>
+      <h2>Plug it in. Pick a game.</h2>
+      <p>Click the USB stick, let the old computer start, then play one of four tiny games made for this page.</p>
+      <div class="live-points"><span><b>1</b> Insert USB</span><span><b>2</b> Boot library</span><span><b>3</b> Pick a game</span></div>
+      <small>This is a demo of the launcher screen. The real one runs on your own computer, offline.</small>
+    </div>
+    <div id="plugcade-live-demo" class="pcd-demo" aria-label="Interactive demonstration of Plugcade Kid Mode">
+      <div class="pcd-machine">
+        <div class="pcd-screen-shell">
+          <div class="pcd-screen" data-state="off" tabindex="0">
+            <div class="pcd-scanlines" aria-hidden="true"></div>
+            <div class="pcd-off-view"><span>OLD COMPUTER</span><strong>NO SIGNAL</strong><small>INSERT THE USB BELOW</small></div>
+            <div class="pcd-boot-view" aria-live="polite"><strong>PLUGCADE</strong><div class="pcd-boot-log"></div><div class="pcd-boot-bar"><i></i></div></div>
+            <div class="pcd-library-view">
+              <div class="pcd-library-top"><strong>KID MODE</strong><span>4 GAMES READY</span></div>
+              <div class="pcd-library-grid" role="list" aria-label="Choose a game">
+                <button type="button" class="pcd-library-tile is-selected" data-game="stars" aria-pressed="true"><span class="pcd-cover pcd-cover-stars" aria-hidden="true"><i>★</i></span><b>STAR CATCHER</b><small>CATCH + DODGE</small></button>
+                <button type="button" class="pcd-library-tile" data-game="moon" aria-pressed="false"><span class="pcd-cover pcd-cover-moon" aria-hidden="true"><i>☾</i></span><b>MOON HOPPER</b><small>BOUNCE HIGH</small></button>
+                <button type="button" class="pcd-library-tile" data-game="rocket" aria-pressed="false"><span class="pcd-cover pcd-cover-rocket" aria-hidden="true"><i>▲</i></span><b>ROCKET RUN</b><small>DODGE + FLY</small></button>
+                <button type="button" class="pcd-library-tile" data-game="breaker" aria-pressed="false"><span class="pcd-cover pcd-cover-breaker" aria-hidden="true"><i>●</i></span><b>PIXEL BREAKER</b><small>SMASH BRICKS</small></button>
+              </div>
+              <div class="pcd-library-actions"><button type="button" class="pcd-button pcd-prev" aria-label="Previous game">←</button><button type="button" class="pcd-button pcd-play"><span>PLAY</span><b class="pcd-play-title">STAR CATCHER</b></button><button type="button" class="pcd-button pcd-next" aria-label="Next game">→</button></div>
+              <small class="pcd-library-help">ARROWS CHOOSE · ENTER PLAYS</small>
+            </div>
+            <div class="pcd-game-view">
+              <div class="pcd-game-hud"><span><b class="pcd-hud-label">STARS</b> <b class="pcd-score">0</b></span><span class="pcd-game-name">STAR CATCHER</span><span>TIME <b class="pcd-time">20</b></span><span aria-label="Lives">♥ <b class="pcd-lives">3</b></span><button type="button" class="pcd-game-exit" aria-label="Return to the game library">×</button></div>
+              <canvas class="pcd-canvas" width="640" height="360" role="img" aria-label="Star Catcher game. Move left and right to catch stars and avoid glitches."></canvas>
+              <div class="pcd-touch-controls" aria-label="Game controls"><button type="button" class="pcd-control pcd-left" aria-label="Move left">← LEFT</button><button type="button" class="pcd-control pcd-right" aria-label="Move right">RIGHT →</button></div>
+              <div class="pcd-game-over" aria-live="polite"><strong class="pcd-result">ARCADE COMPLETE</strong><span class="pcd-final-score"></span><div><button type="button" class="pcd-button pcd-again">PLAY AGAIN</button><button type="button" class="pcd-button secondary pcd-library">LIBRARY</button></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="pcd-machine-foot" aria-hidden="true"></div>
+      </div>
+      <div class="pcd-usb-dock">
+        <button type="button" class="pcd-usb-stick pcd-insert" aria-label="Insert the Plugcade USB stick"><span class="pcd-usb-body"><b>P</b><span>PLUGCADE<small>ARCADE USB</small></span><i aria-hidden="true"></i></span><span class="pcd-usb-plug" aria-hidden="true"><i></i><i></i></span></button>
+        <span class="pcd-usb-arrow" aria-hidden="true">→</span><span class="pcd-usb-port" aria-hidden="true"><i></i><b>USB</b></span><span class="pcd-usb-hint">CLICK THE USB TO INSERT</span>
+      </div>
+      <div class="pcd-status"><span>KEYBOARD: ← → + ENTER</span><span>TOUCH: BUTTONS BELOW GAME</span><button type="button" class="pcd-sound" aria-pressed="false">SOUND: OFF</button></div>
+    </div>
+  </section>
+
+  <section id="what" class="section clarity">
+    <div class="section-title"><span class="eyebrow">WHAT IT DOES</span><h2>One home for the games you already have.</h2><p>Plugcade is not a game store and does not download games. It sorts your collection and starts each game in the right emulator.</p></div>
+    <div class="answer-grid">
+      <article class="answer-card bring"><span>1 · YOU BRING</span><h3>Your games and emulators</h3><p>Game files, DOS folders and disc images you own, plus the emulators you like.</p><div class="format-tags"><b>.NES</b><b>.GBA</b><b>.ZIP</b><b>.CUE/BIN</b><b>.ISO</b><b>DOS</b></div></article>
+      <article class="answer-card organize-card"><span>2 · PLUGCADE DOES</span><h3>The organizing</h3><p>It copies games into tidy folders, builds the library and tells each emulator what to start. Your originals are never moved or deleted.</p><pre class="portable-tree" aria-label="Example Plugcade folder structure">PLUGCADE/
+├─ Library/
+├─ Emulators/
+├─ Saves/
+└─ START_PLUGCADE</pre></article>
+      <article class="answer-card result-card"><span>3 · YOU GET</span><h3>An arcade in your pocket</h3><p>One library that goes wherever the USB goes, with saves kept beside the games and backed up daily.</p><div class="result-stamp">PLUG IN · PICK · PLAY</div></article>
+    </div>
+  </section>
+
+  <section id="how" class="setup-flow">
+    <div class="setup-heading"><span class="eyebrow">SETUP</span><h2>Set it up once. Then just play.</h2><p>A grown-up does this part one time. After that it opens straight to the games.</p></div>
+    <ol class="setup-grid">
+      <li><b>1</b><div><strong>Unzip Plugcade</strong><span>Put the whole folder on a USB drive or directly on the computer. Nothing installs into Windows.</span></div></li>
+      <li><b>2</b><div><strong>Choose your systems</strong><span>Tick the consoles and computers you want. Plugcade makes the folders.</span></div></li>
+      <li><b>3</b><div><strong>Add games and emulators</strong><span>Drop files into the matching folders, or point Plugcade at a collection you already have.</span></div></li>
+      <li><b>4</b><div><strong>Open Kid Mode</strong><span>Big covers and three choices: Play, Say and Help. No settings or delete buttons.</span></div></li>
+    </ol>
+    <div class="setup-note"><strong>Why are emulators separate?</strong><span>A Windows XP laptop and a Windows 11 desktop need different ones. Choosing your own keeps Plugcade tiny and lets it run on much older computers.</span></div>
+  </section>
+
+  <section id="formats" class="section format-section">
+    <div class="section-title"><span class="eyebrow">26 SYSTEMS</span><h2>From DOS to PlayStation.</h2><p>Cartridge games, disc games and whole DOS folders sit side by side on the same shelf.</p></div>
+    <div class="format-summary">
+      <article class="format-card"><span>ROM FILES</span><h3>One-file games</h3><p>Examples include <code>.nes</code>, <code>.sfc</code>, <code>.gb</code>, <code>.gba</code>, <code>.z64</code>, <code>.md</code>, <code>.pce</code> and many more.</p></article>
+      <article class="format-card"><span>DISC GAMES</span><h3>Images and track sets</h3><p>Plugcade recognizes formats such as <code>.iso</code>, <code>.chd</code> and descriptor-led sets such as <code>.cue + .bin</code>.</p></article>
+      <article class="format-card"><span>COMPUTER GAMES</span><h3>Complete DOS folders</h3><p>Keep the whole game folder together. Plugcade looks for a suitable <code>.exe</code>, <code>.com</code> or <code>.bat</code> launch target.</p></article>
+    </div>
+    <details class="adapter-details"><summary>See all 26 systems</summary><div class="system-chips"><span>DOS</span><span>DOS CD</span><span>ARCADE</span><span>NES</span><span>SNES</span><span>N64</span><span>GB</span><span>GBC</span><span>GBA</span><span>VIRTUAL BOY</span><span>GENESIS</span><span>MASTER SYSTEM</span><span>GAME GEAR</span><span>32X</span><span>SEGA CD</span><span>PS1</span><span>PC ENGINE</span><span>ATARI 2600</span><span>ATARI 7800</span><span>LYNX</span><span>NEO GEO POCKET</span><span>WONDERSWAN</span><span>COLECOVISION</span><span>INTELLIVISION</span><span>MSX</span><span>AMIGA</span></div></details>
+    <div class="honest"><strong>Will my game run?</strong><p>That depends on the emulator you choose and the computer you use. Plugcade finds the game and starts it.</p></div>
+  </section>
+
+  <section id="downloads" class="section downloads">
+    <div class="section-title"><span class="eyebrow">DOWNLOAD</span><h2>Get Plugcade.</h2><p>Unzip it onto a USB drive or any folder, then open START_PLUGCADE.</p></div>
+    <div class="download-card featured"><div class="badge">AVAILABLE NOW</div><div><span class="version">VERSION 0.4 ALPHA</span><h3>Plugcade</h3><p>Kid Mode, automatic importing, 26 systems, cover art, spoken game names, saves kept per game and daily save backups.</p><div class="included-grid"><span><b>INCLUDED</b>Launcher and folders</span><span><b>YOU ADD</b>Games and emulators</span></div></div><div class="download-action"><a class="button primary" href="downloads/Plugcade-Core-0.4-alpha.zip" download>↓ DOWNLOAD ZIP</a><small id="zipmeta">About 23 KB</small><a class="source" href="downloads/Plugcade-Core-0.4-alpha.sha256.txt">Verify SHA-256 →</a><a class="source" href="https://github.com/rbt4/retrolauncherusb/tree/main/launcher">Browse the source →</a></div></div>
+    <div class="download-warning"><strong>Alpha means test first.</strong><span>This is an early version. Keep another copy of your games and saves.</span></div>
+  </section>
+
+  <section id="support" class="support"><div class="coffee">K</div><div><span class="eyebrow">FREE AND OPEN SOURCE</span><h2>Like it? Chip in.</h2><p>If Plugcade gives an old computer another life, a small tip helps keep it going. Everything stays free either way.</p><a class="button primary" href="https://ko-fi.com/rbt4dev">SUPPORT PLUGCADE ON KO-FI →</a></div></section>
+
+  <section class="legal"><strong>Bring your own games.</strong><p>Plugcade contains no commercial games, ROMs, disc images, BIOS files or licence keys. Only use games you have the right to use.</p></section>
+</main>
+
+<footer><div class="brand invert"><b>P</b><span>PLUGCADE<small>LET OLD COMPUTERS PLAY.</small></span></div><p>Free, offline and open source.</p><div><a href="https://ko-fi.com/rbt4dev">Ko-fi</a> · <a href="https://github.com/rbt4/retrolauncherusb">GitHub repository ↗</a></div></footer>
+<script src="app.js?v=0.6.0"></script>
+</body>
+</html>
