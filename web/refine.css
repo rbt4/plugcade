@@ -342,3 +342,10 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
   .pcd-boot-bar i{animation:none;width:100%}
   .pcd-machine,.kid-console{transform:none!important}
 }
+
+/* On a phone the playable demo comes first; its own hints replace the steps. */
+@media(max-width:650px){
+  .live-points,.live-copy>small{display:none}
+  .live-arcade{gap:22px;padding-top:44px}
+  footer a{display:inline-block;padding:10px 0}
+}
