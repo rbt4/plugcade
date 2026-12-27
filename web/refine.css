@@ -5,10 +5,10 @@ img,svg,canvas{max-width:100%}
 button,a{-webkit-tap-highlight-color:transparent}
 button{color:inherit}
 a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid #fff;box-shadow:0 0 0 7px var(--ink);outline-offset:2px}
-.skip-link{position:fixed;left:18px;top:-80px;z-index:100;padding:12px 16px;background:var(--yellow);border:3px solid var(--ink);font:700 11px "Space Mono"}
+.skip-link{position:fixed;left:18px;top:-80px;z-index:100;padding:12px 16px;background:var(--yellow);border:3px solid var(--ink);font:700 12px "Space Mono"}
 .skip-link:focus{top:12px}
 .anchor-target{position:absolute;top:0}
-.menu-toggle{display:none;min-width:48px;min-height:48px;align-items:center;justify-content:center;gap:7px;background:var(--yellow);border:3px solid var(--ink);border-radius:9px;box-shadow:3px 3px 0 var(--ink);font:700 10px "Space Mono";cursor:pointer}
+.menu-toggle{display:none;min-width:48px;min-height:48px;align-items:center;justify-content:center;gap:7px;background:var(--yellow);border:3px solid var(--ink);border-radius:9px;box-shadow:3px 3px 0 var(--ink);font:700 12px "Space Mono";cursor:pointer}
 .menu-toggle span:first-child{font-size:19px;line-height:1}
 .site-nav a{min-height:42px;display:inline-flex;align-items:center}
 .hero-copy,.live-copy,.family-copy,.download-card>div,.support>div{min-width:0}
@@ -21,14 +21,14 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
 .live-arcade{padding:88px max(5vw,30px);display:grid;grid-template-columns:minmax(260px,.72fr) minmax(520px,1.28fr);gap:clamp(34px,6vw,90px);align-items:center;background:#28213c;color:white;border-bottom:4px solid var(--ink)}
 .live-copy h2{margin:13px 0 18px;font-size:clamp(42px,5.5vw,72px);line-height:.94;letter-spacing:-.045em;color:var(--yellow)}
 .live-copy>p{font-size:20px;line-height:1.5;color:#f8efe2}
-.live-copy>small{display:block;margin-top:24px;color:#cfc7db;font:700 10px/1.55 "Space Mono"}
+.live-copy>small{display:block;margin-top:24px;color:#cfc7db;font:700 12px/1.55 "Space Mono"}
 .live-points{display:grid;gap:10px;margin:28px 0}
 .live-points span{display:flex;align-items:center;gap:12px;font-weight:700}
 .live-points b{display:grid;place-items:center;flex:0 0 34px;height:34px;border:2px solid white;border-radius:50%;background:var(--orange);font:10px "Press Start 2P"}
 .pcd-demo{--game-bg:#151126;--game-grid:#3d3652;--game-player:#35aef4;--game-star:#ffd13b;--game-danger:#ff522e;min-width:0}
 .pcd-machine{position:relative;max-width:760px;margin:0 auto;filter:drop-shadow(14px 16px 0 #100d19)}
 .pcd-screen-shell{position:relative;padding:26px 28px 34px;background:#ddd3c1;border:5px solid var(--ink);border-radius:30px 30px 46px 46px}
-.pcd-screen-shell:before{content:"PLUGCADE CRT-03";position:absolute;left:31px;bottom:9px;color:#5a526a;font:700 8px "Space Mono";letter-spacing:.09em}
+.pcd-screen-shell:before{content:"PLUGCADE CRT-03";position:absolute;left:31px;bottom:9px;color:#5a526a;font:700 10px "Space Mono";letter-spacing:.09em}
 .pcd-screen-shell:after{content:"";position:absolute;right:30px;bottom:13px;width:9px;height:9px;border:2px solid var(--ink);border-radius:50%;background:var(--green);box-shadow:0 0 9px var(--green)}
 .pcd-screen{position:relative;min-height:430px;overflow:hidden;background:var(--game-bg);color:#d7f6ff;border:9px solid #5a526a;border-radius:15px;box-shadow:inset 0 0 45px #35aef433;font-family:"Space Mono",monospace}
 .pcd-screen:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:9;background:radial-gradient(ellipse at center,transparent 45%,#0008 110%)}
@@ -64,8 +64,8 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
 .pcd-machine-foot{position:relative;width:38%;height:46px;margin:0 auto;background:#ddd3c1;border:5px solid var(--ink);border-top:0}
 .pcd-machine-foot:after{content:"";position:absolute;width:180%;height:16px;left:-40%;bottom:-16px;background:#ddd3c1;border:5px solid var(--ink);border-radius:8px}
 .pcd-machine-foot i{position:absolute;right:-49%;top:-32px;width:86px;height:35px;background:var(--yellow);border:4px solid var(--ink);border-radius:7px;transform:rotate(-7deg);box-shadow:5px 5px 0 #100d19}
-.pcd-machine-foot i:after{content:"USB";position:absolute;inset:0;display:grid;place-items:center;color:var(--ink);font:8px "Press Start 2P"}
-.pcd-status{display:flex;justify-content:center;gap:20px;margin-top:32px;color:#bfb7cc;font:700 9px "Space Mono"}
+.pcd-machine-foot i:after{content:"USB";position:absolute;inset:0;display:grid;place-items:center;color:var(--ink);font:9px "Press Start 2P"}
+.pcd-status{display:flex;justify-content:center;gap:20px;margin-top:32px;color:#bfb7cc;font:700 10px "Space Mono"}
 .pcd-screen[data-state="boot"] .pcd-off-view{display:none}
 .pcd-screen[data-state="boot"] .pcd-boot-view{display:flex}
 .pcd-screen[data-state="library"] .pcd-off-view,.pcd-screen[data-state="library"] .pcd-boot-view{display:none}
@@ -85,8 +85,8 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
 .pcd-library-tile{min-width:0;padding:7px;background:#fffaf0;color:var(--ink);border:3px solid #777084;border-radius:5px;box-shadow:3px 3px 0 #080611;cursor:pointer;font-family:"Press Start 2P";text-align:left;transition:transform .12s,border-color .12s,box-shadow .12s;touch-action:manipulation}
 .pcd-library-tile:hover{transform:translateY(-2px);border-color:#ddd3c1}
 .pcd-library-tile.is-selected{border-color:var(--yellow);box-shadow:0 0 0 3px var(--orange),5px 6px 0 #080611;transform:translateY(-3px)}
-.pcd-library-tile b{display:block;min-height:25px;margin-top:7px;font-size:7px;line-height:1.45}
-.pcd-library-tile small{display:block;color:#706879;font:700 7px/1.35 "Space Mono"}
+.pcd-library-tile b{display:block;min-height:25px;margin-top:7px;font-size:8px;line-height:1.45}
+.pcd-library-tile small{display:block;color:#706879;font:700 10px/1.35 "Space Mono"}
 .pcd-cover{position:relative;height:102px;display:grid;place-items:center;overflow:hidden;border:2px solid var(--ink);color:var(--yellow);font:40px "Press Start 2P";text-shadow:3px 3px 0 var(--ink)}
 .pcd-cover i{position:relative;z-index:2;font-style:normal}
 .pcd-cover-stars{background:radial-gradient(circle at 28% 24%,#fff 0 2px,transparent 3px),radial-gradient(circle at 72% 40%,#fff 0 1px,transparent 2px),linear-gradient(145deg,#f65b9a,var(--orange))}
@@ -99,20 +99,20 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
 .pcd-library-actions{display:grid;grid-template-columns:46px minmax(0,1fr) 46px;gap:8px;width:min(100%,410px)}
 .pcd-library-actions .pcd-button{padding:8px}
 .pcd-library-actions .pcd-play{display:flex;align-items:center;justify-content:center;gap:9px}
-.pcd-play-title{font-size:7px;color:#5b3140}
-.pcd-library-help{color:#aaa2b8;font:700 8px "Space Mono"}
+.pcd-play-title{font-size:8px;color:#5b3140}
+.pcd-library-help{color:#aaa2b8;font:700 10px "Space Mono"}
 .pcd-game-hud{align-items:center}
 .pcd-game-name{max-width:170px;overflow:hidden;text-overflow:ellipsis;color:var(--yellow);white-space:nowrap}
 .pcd-game-exit{width:28px;height:26px;display:grid;place-items:center;flex:none;padding:0;background:#3b344c;color:#fff;border:1px solid #716a7e;border-radius:4px;font:18px/1 "Space Mono";cursor:pointer}
 .pcd-game-exit:hover{background:var(--orange);border-color:var(--orange)}
-.pcd-usb-dock{position:relative;width:min(100%,500px);height:94px;margin:31px auto 0;filter:drop-shadow(5px 6px 0 #100d19)}
+.pcd-usb-dock{position:relative;width:min(100%,500px);height:94px;margin:31px auto 0}
 .pcd-usb-stick{position:absolute;left:0;top:5px;z-index:3;width:202px;height:56px;display:flex;align-items:stretch;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;transition:left .65s cubic-bezier(.2,.82,.2,1),transform .18s;touch-action:manipulation}
 .pcd-usb-stick:hover{transform:translateY(-3px)}
 .pcd-usb-stick:disabled{opacity:1;cursor:default}
 .pcd-usb-body{position:relative;width:150px;display:flex;align-items:center;gap:9px;padding:8px 11px;background:var(--yellow);border:4px solid var(--ink);border-radius:10px 0 0 10px;box-shadow:inset 0 -7px #e9ae20}
 .pcd-usb-body>b{width:31px;height:31px;display:grid;place-items:center;flex:none;background:var(--orange);color:white;border:3px solid var(--ink);font:11px "Press Start 2P"}
-.pcd-usb-body>span{font:8px "Press Start 2P";text-align:left}
-.pcd-usb-body small{display:block;margin-top:5px;font:700 6px "Space Mono"}
+.pcd-usb-body>span{font:9px "Press Start 2P";text-align:left}
+.pcd-usb-body small{display:block;margin-top:5px;font:700 10px "Space Mono"}
 .pcd-usb-body>i{position:absolute;left:7px;top:50%;width:8px;height:15px;border:3px solid var(--ink);border-radius:50%;transform:translateY(-50%)}
 .pcd-usb-plug{position:relative;width:52px;margin-block:5px;background:linear-gradient(#e9edf0 0 18%,#a8b0b8 19% 80%,#d8dde1 81%);border:4px solid var(--ink);border-left:0;border-radius:0 5px 5px 0;box-shadow:inset -7px 0 #858e97}
 .pcd-usb-plug i{position:absolute;top:8px;width:7px;height:7px;border:2px solid #626970;background:#dce1e5}
@@ -120,26 +120,26 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
 .pcd-usb-arrow{position:absolute;left:48%;top:16px;color:var(--yellow);font:26px "Press Start 2P";animation:pcdNudge .9s ease-in-out infinite alternate}
 .pcd-usb-port{position:absolute;right:0;top:10px;width:86px;height:47px;display:flex;align-items:center;gap:7px;padding:7px;background:#ddd3c1;border:4px solid var(--ink);border-radius:7px;color:var(--ink)}
 .pcd-usb-port i{width:47px;height:18px;background:#17131f;border:3px solid var(--ink);box-shadow:inset 0 0 0 3px #5c5667}
-.pcd-usb-port b{font:7px "Press Start 2P";transform:rotate(90deg)}
-.pcd-usb-hint{position:absolute;left:0;right:0;bottom:0;text-align:center;color:#cfc7db;font:700 8px "Space Mono";letter-spacing:.07em}
+.pcd-usb-port b{font:9px "Press Start 2P";transform:rotate(90deg)}
+.pcd-usb-hint{position:absolute;left:0;right:0;bottom:0;text-align:center;color:#cfc7db;font:700 10px "Space Mono";letter-spacing:.07em}
 .pcd-demo.is-inserted .pcd-usb-stick{left:calc(100% - 292px);transform:none}
 .pcd-demo.is-inserted .pcd-usb-arrow{opacity:0}
 .pcd-demo.is-inserted .pcd-usb-body{box-shadow:inset 0 -7px #e9ae20,0 0 18px #ffd13b55}
 .pcd-status{align-items:center;flex-wrap:wrap;margin-top:4px}
-.pcd-sound{min-height:30px;padding:6px 8px;background:transparent;color:#bfb7cc;border:1px solid #6e667b;border-radius:4px;font:700 8px "Space Mono";cursor:pointer}
+.pcd-sound{min-height:30px;padding:6px 8px;background:transparent;color:#bfb7cc;border:1px solid #6e667b;border-radius:4px;font:700 10px "Space Mono";cursor:pointer}
 .pcd-sound[aria-pressed="true"]{background:#a9f2c0;color:#18131f;border-color:#a9f2c0}
 @keyframes pcdBlink{50%{opacity:.3}}
 @keyframes pcdNudge{to{transform:translateX(8px)}}
 
 /* Product-first story: explain the portable system before showing the spectacle. */
-.hero-note{display:block;max-width:680px;margin-top:22px;padding:10px 13px;background:#fff4dfcc;border-left:4px solid var(--ink);color:#442d3d;font:700 10px/1.55 "Space Mono"}
+.hero-note{display:block;max-width:680px;margin-top:22px;padding:10px 13px;background:#fff4dfcc;border-left:4px solid var(--ink);color:#442d3d;font:700 12px/1.55 "Space Mono"}
 .clarity{background:var(--cream)}
 .definition-box{max-width:1080px;margin:-9px 0 34px;padding:19px 22px;display:flex;gap:18px;align-items:flex-start;background:var(--yellow);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
 .definition-box strong{flex:0 0 auto;font-size:23px;line-height:1.2}
 .definition-box span{font-size:19px;font-weight:600;line-height:1.45}
 .answer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .answer-card{min-width:0;padding:25px;background:var(--paper);border:4px solid var(--ink);box-shadow:7px 7px 0 var(--ink)}
-.answer-card>span,.format-card>span{color:var(--orange);font:700 9px "Space Mono";letter-spacing:.12em}
+.answer-card>span,.format-card>span{color:var(--rust);font:700 12px "Space Mono";letter-spacing:.12em}
 .answer-card h3{margin:8px 0 7px;font-size:30px;line-height:1.05}
 .answer-card p{margin:0;color:var(--muted);line-height:1.5}
 .answer-card.organize-card{background:var(--ink);color:white}
@@ -147,8 +147,8 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
 .answer-card.result-card{background:var(--blue)}
 .answer-card.result-card p{color:#2d3552}
 .format-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
-.format-tags b{padding:6px 8px;background:white;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font:700 8px "Space Mono"}
-.portable-tree{margin:18px 0 0;padding:14px;overflow:auto;background:#161122;color:#b9f4cc;border:2px solid #685f79;font:700 11px/1.55 "Space Mono"}
+.format-tags b{padding:6px 8px;background:white;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font:700 12px "Space Mono"}
+.portable-tree{margin:18px 0 0;padding:14px;overflow:auto;background:#161122;color:#b9f4cc;border:2px solid #685f79;font:700 12px/1.55 "Space Mono"}
 .result-stamp{margin-top:23px;padding:13px 8px;background:var(--yellow);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);text-align:center;font:10px "Press Start 2P"}
 .magic{background:var(--blue);border-top:4px solid var(--ink);border-bottom:4px solid var(--ink)}
 .magic .section-title p{color:#2f3952}
@@ -157,7 +157,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
 .magic-number{width:48px;height:48px;display:grid;place-items:center;flex:0 0 48px;background:var(--orange);color:white;border:3px solid var(--ink);border-radius:50%;font:10px "Press Start 2P"}
 .magic-card h3{margin:0 0 7px;font-size:30px;line-height:1.04}
 .magic-card p{margin:0 0 13px;color:#5f5869;line-height:1.48}
-.magic-card small{display:block;padding-top:12px;border-top:2px solid #ded1bb;color:#625b6d;font:700 9px/1.55 "Space Mono"}
+.magic-card small{display:block;padding-top:12px;border-top:2px solid #ded1bb;color:#625b6d;font:700 12px/1.55 "Space Mono"}
 .magic-card code,.format-card code{padding:1px 4px;background:#e9e0d2;border:1px solid #a49aa7;font:700 .82em "Space Mono"}
 .setup-flow{padding:82px max(5vw,30px);background:var(--yellow);border-bottom:4px solid var(--ink)}
 .setup-heading{max-width:900px;margin-bottom:38px}
@@ -190,7 +190,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
 .versions-section td:first-child{white-space:nowrap}
 .included-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
 .included-grid span{padding:12px;background:#eee2cd;border:2px solid var(--ink);font-size:14px;line-height:1.35}
-.included-grid b{display:block;margin-bottom:3px;color:var(--orange);font:700 8px "Space Mono"}
+.included-grid b{display:block;margin-bottom:3px;color:var(--rust);font:700 12px "Space Mono"}
 .download-warning{margin-top:28px;padding:19px 22px;display:flex;gap:18px;align-items:flex-start;background:#fff0bd;border:3px solid var(--ink)}
 .download-warning strong{flex:0 0 auto;font-size:21px}.download-warning span{line-height:1.45}
 
@@ -218,7 +218,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
   header{height:68px;padding:9px 12px}
   .brand{gap:7px;font-size:12px}
   .brand>b{width:37px;height:37px;box-shadow:2px 2px 0 var(--ink)}
-  .brand small{font-size:6px;letter-spacing:.08em}
+  .brand small{font-size:10px;letter-spacing:.08em}
   .menu-toggle{min-width:46px;min-height:44px;padding:7px}
   .hero{min-height:auto;padding:46px 18px 38px;display:block}
   .hero-copy{width:100%}
@@ -256,12 +256,12 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
   .live-copy>p{font-size:18px}
   .pcd-machine{filter:drop-shadow(7px 8px 0 #100d19)}
   .pcd-screen-shell{padding:12px 12px 27px;border-width:4px;border-radius:20px 20px 30px 30px}
-  .pcd-screen-shell:before{left:16px;bottom:7px;font-size:6px}
+  .pcd-screen-shell:before{left:16px;bottom:7px;font-size:8px}
   .pcd-screen-shell:after{right:17px;bottom:9px;width:7px;height:7px}
   .pcd-screen{min-height:326px;border-width:6px}
   .pcd-off-view,.pcd-boot-view,.pcd-library-view{min-height:326px;padding:18px}
   .pcd-library-view{padding-top:57px}
-  .pcd-library-top,.pcd-game-hud{padding:10px 8px;font-size:7px}
+  .pcd-library-top,.pcd-game-hud{padding:10px 8px;font-size:8px}
   .pcd-game-view{min-height:326px;padding-top:41px}
   .pcd-game-tile{width:min(180px,78%);padding:8px;font-size:8px}
   .pcd-game-tile .pcd-cover{height:88px;margin-bottom:8px;font-size:38px}
@@ -302,30 +302,30 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
   .pcd-library-view{gap:8px;padding:49px 8px 8px}
   .pcd-library-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
   .pcd-library-tile{display:grid;grid-template-columns:58px minmax(0,1fr);grid-template-rows:auto auto;column-gap:7px;align-items:center;padding:5px}
-  .pcd-library-tile b{min-height:0;margin:0;font-size:6px}
-  .pcd-library-tile small{font-size:6px}
+  .pcd-library-tile b{min-height:0;margin:0;font-size:8px}
+  .pcd-library-tile small{font-size:8px}
   .pcd-cover{grid-row:1/3;width:58px;height:55px;font-size:25px}
   .pcd-cover-breaker i{font-size:15px}
   .pcd-library-actions{grid-template-columns:42px minmax(0,1fr) 42px;gap:5px}
   .pcd-library-actions .pcd-play{gap:5px}
-  .pcd-play-title{font-size:6px}
-  .pcd-library-help{font-size:7px}
-  .pcd-game-name{max-width:88px;font-size:6px}
+  .pcd-play-title{font-size:8px}
+  .pcd-library-help{font-size:8px}
+  .pcd-game-name{max-width:88px;font-size:8px}
   .pcd-usb-dock{height:86px;margin-top:25px}
   .pcd-usb-stick{width:164px;height:49px}
   .pcd-usb-body{width:122px;gap:5px;padding:6px 7px;border-width:3px}
   .pcd-usb-body>b{width:27px;height:27px;font-size:9px}
-  .pcd-usb-body>span{font-size:6px}
+  .pcd-usb-body>span{font-size:8px}
   .pcd-usb-body small{font-size:5px}
   .pcd-usb-body>i{display:none}
   .pcd-usb-plug{width:42px;border-width:3px;border-left:0}
   .pcd-usb-plug i{width:5px;height:5px;top:8px}
   .pcd-usb-port{width:70px;height:42px;padding:5px;border-width:3px}
   .pcd-usb-port i{width:38px;height:16px}
-  .pcd-usb-port b{font-size:6px}
+  .pcd-usb-port b{font-size:8px}
   .pcd-usb-arrow{left:51%;top:13px;font-size:19px}
   .pcd-demo.is-inserted .pcd-usb-stick{left:calc(100% - 220px)}
-  .pcd-usb-hint{font-size:7px}
+  .pcd-usb-hint{font-size:8px}
   .pcd-status{margin-top:2px}
 }
 
@@ -334,7 +334,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
   .menu-toggle span:last-child{display:none}
   .site-nav{left:8px;right:8px}
   .hero h1{font-size:42px}
-  .pcd-game-hud span{font-size:6px}
+  .pcd-game-hud span{font-size:8px}
   .pcd-control{padding-inline:7px}
 }
 
@@ -349,3 +349,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:4px solid 
   .live-arcade{gap:22px;padding-top:44px}
   footer a{display:inline-block;padding:10px 0}
 }
+.result-card>span{color:var(--ink)}
+.organize-card>span{color:var(--yellow)}
+.pcd-usb-stick,.pcd-usb-port{filter:drop-shadow(5px 6px 0 #100d19)}
+@media(max-width:650px){.pcd-status{margin-top:26px}.pcd-usb-body small{font-size:8px;letter-spacing:-.04em}}

@@ -1,0 +1,26 @@
+name: Report a problem
+description: Something in Plugcade does not work
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public, so please leave out names, addresses and anything else private.
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows version"
+      placeholder: "Windows 10"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: "Game system and emulator"
+      placeholder: "SNES with Snes9x"
+    validations:
+      required: false
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened, and what did you expect?"
+    validations:
+      required: true
