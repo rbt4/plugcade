@@ -2,7 +2,7 @@
 
 Put your classic games on a USB drive and play them on a Windows computer from one big, simple screen. Nothing to install, no internet needed, and under 25 KB.
 
-**[Try the demo](https://rbt4.github.io/retrolauncherusb/#play-live)** · **[Download](https://rbt4.github.io/retrolauncherusb/downloads/Plugcade-Core-0.4-alpha.zip)** · [Checksum](https://rbt4.github.io/retrolauncherusb/downloads/Plugcade-Core-0.4-alpha.sha256.txt)
+**[Try the demo](https://rbt4.github.io/plugcade/#play-live)** · **[Download](https://rbt4.github.io/plugcade/downloads/Plugcade-Core-0.4-alpha.zip)** · [Checksum](https://rbt4.github.io/plugcade/downloads/Plugcade-Core-0.4-alpha.sha256.txt)
 
 ![The Plugcade website: a cartoon computer and a Plugcade USB stick](docs/preview.png)
 
@@ -45,4 +45,4 @@ Kid Mode is a simpler screen, not a parental control.
 
 [MIT](LICENSE). Third-party components keep their own licenses.
 
-If you like it, [star it on GitHub](https://github.com/rbt4/retrolauncherusb). It helps other people find it.
+If you like it, [star it on GitHub](https://github.com/rbt4/plugcade). It helps other people find it.
